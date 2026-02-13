@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Virtual env
+venv/
+aug_venv/
+
+# Build
+dist/
+build/
+*.egg-info/
+
+# IDE
+.vscode/
+.idea/
+
+# Claude
+.claude/settings.local.json
+
+nul
+
+tests/assets
+.claude
+.pytest_cache
+.ruff_cache
+
+tests_results
