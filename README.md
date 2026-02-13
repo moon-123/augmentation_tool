@@ -88,6 +88,14 @@ dist\ds_tool\ds_tool.exe
 
 자세한 패키징/배포/트러블슈팅 가이드: [docs/packaging.md](docs/packaging.md)
 
+### Linux 서버 배포 (CLI)
+```bash
+pip install .              # PySide6 없이 CLI만 설치
+ds-tool run --input <입력폴더> --output <출력폴더>
+```
+
+자세한 Linux 배포/wheel/Docker 가이드: [docs/deploy_linux.md](docs/deploy_linux.md)
+
 ## 프로젝트 구조
 
 ```
@@ -96,9 +104,12 @@ repo/
 ├── DECISIONS.md         # 아키텍처 결정 기록
 ├── README.md
 ├── pyproject.toml
-├── ds_tool.spec         # PyInstaller 빌드 설정
+├── ds_tool.spec         # PyInstaller 빌드 설정 (Windows GUI)
+├── ds_tool_linux.spec   # PyInstaller 빌드 설정 (Linux CLI)
+├── Dockerfile           # Docker 이미지 정의
 ├── scripts/
-│   └── build_exe.ps1    # EXE 빌드 스크립트
+│   ├── build_exe.ps1    # Windows EXE 빌드 스크립트
+│   └── build_linux.sh   # Linux 바이너리 빌드 스크립트
 ├── src/
 │   └── ds_tool/
 │       ├── app/         # Use cases (Import, Run, Export, Preview)
@@ -109,7 +120,9 @@ repo/
 ├── tests/
 │   └── assets/          # 소규모 샘플 데이터셋
 └── docs/
-    └── packaging.md     # 패키징/배포 가이드
+    ├── packaging.md     # Windows EXE 패키징 가이드
+    ├── deploy_linux.md  # Linux 배포/wheel 가이드
+    └── folder_guide.md  # 포맷별 폴더 지정 가이드
 ```
 
 ## 처리 흐름

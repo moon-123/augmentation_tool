@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+aug_venv/
+
+# Build artifacts
+dist/
+build/
+
+# IDE / editor
+.vscode/
+.idea/
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# CI / tools
+.ruff_cache/
+.pytest_cache/
+.claude/
+tests_results/
+
+# Docs / meta (not needed in image)
+docs/
+CLAUDE.md
+CLAUDE_linux.md
+DECISIONS.md
+README.md
+*.spec
+scripts/
+
+# Tests (not needed in production image)
+tests/
